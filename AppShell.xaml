@@ -1,0 +1,11 @@
+<Shell
+    x:Class="SMARTrackM.AppShell"
+    xmlns:local="clr-namespace:SMARTrackM"
+    Title="SMARTrackM">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
