@@ -4,7 +4,7 @@
              Title="SMARTrack Sign In">
 
     <ScrollView>
-        <VerticalStackLayout Padding="30" Spacing="15" VerticalOptions="Center">
+        <VerticalStackLayout Padding="30,20,30,30" Spacing="15" VerticalOptions="Start">
 
             <Label Text="Please sign in using your SMARTrack credentials."
                    FontSize="16"
