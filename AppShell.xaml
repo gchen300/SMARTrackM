@@ -1,11 +1,23 @@
 <Shell
     x:Class="SMARTrackM.AppShell"
     xmlns:local="clr-namespace:SMARTrackM"
-    Title="SMARTrackM">
+    Title="SMARTrackM"
+    FlyoutBehavior="Flyout">
 
     <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+        Title="Sign In"
+        ContentTemplate="{DataTemplate local:LoginPage}"
+        FlyoutItemIsVisible="False"
+        Route="LoginPage" />
+
+    <ShellContent
+        Title="About"
+        ContentTemplate="{DataTemplate local:AboutPage}"
+        Route="AboutPage" />
+
+    <ShellContent
+        Title="Diagnosis"
+        ContentTemplate="{DataTemplate local:DiagnosisPage}"
+        Route="DiagnosisPage" />
 
 </Shell>
