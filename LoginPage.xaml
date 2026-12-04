@@ -23,9 +23,12 @@
                    ReturnType="Done"
                    Completed="OnSignInClicked" />
 
-            <Button Text="SMARTrack Sign In"
+            <Button x:Name="SignInButton"
+                    Text="SMARTrack Sign In"
                     AutomationId="SignInButton"
                     Clicked="OnSignInClicked" />
+
+            <ActivityIndicator x:Name="Busy" IsVisible="False" />
 
         </VerticalStackLayout>
     </ScrollView>
