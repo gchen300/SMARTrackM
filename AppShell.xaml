@@ -1,7 +1,13 @@
 <Shell
     x:Class="SMARTrackM.AppShell"
     xmlns:local="clr-namespace:SMARTrackM"
+    xmlns:pages="clr-namespace:SMARTrackM.Pages"
     Title="SMARTrackM">
+
+    <ShellContent
+        Title="Login"
+        ContentTemplate="{DataTemplate pages:LoginPage}"
+        Route="LoginPage" />
 
     <ShellContent
         Title="Home"

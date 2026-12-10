@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="SMARTrackM.Pages.LoginPage" Title="Login">
+    <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+        <Label Text="Scan or enter employee ID" Style="{StaticResource SubHeadline}" />
+        <Entry x:Name="EmpIdEntry" Placeholder="Employee ID" Completed="OnLoginClicked" />
+        <Button x:Name="LoginBtn" Text="Login" Clicked="OnLoginClicked" />
+        <ActivityIndicator x:Name="Busy" IsRunning="False" IsVisible="False" />
+    </VerticalStackLayout>
+</ContentPage>
